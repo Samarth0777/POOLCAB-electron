@@ -1,0 +1,235 @@
+.post-wrapper {
+    background-color: rgb(35, 35, 35);
+    padding-left: 60px;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    align-items: center;
+    color: white;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.post-content {
+    background: rgba(97, 97, 97, 0.2);
+    width: 60%;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+    /* box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.207); */
+}
+
+.post-title {
+    margin: 10px;
+}
+
+.post-title h2 {
+    font-weight: 350;
+}
+
+.post-form {
+    display: grid;
+    margin: 10px;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    /* background-color: aqua; */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 350;
+    color: #ffffff;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+/* Hover & Focus Effects */
+.form-group input:hover,
+.form-group select:hover {
+    border: 1px solid rgb(63, 155, 38);
+    ;
+    background-color: #f9f9f9;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+.submit-btn {
+    grid-column: 1 / -1;
+    padding: 14px;
+    background-color: #000000;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Submit Button Hover */
+.submit-btn:hover {
+    background-color: #02ff0f;
+    transform: scale(1.02);
+    color: rgb(255, 255, 255);
+}
+
+.light-post-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    /* Dimming effect */
+    z-index: 10;
+    backdrop-filter: blur(5px);
+    transition: opacity 0.3s ease;
+}
+
+@media (max-width:900px) {
+    .form-group {
+        /* background-color: red; */
+        width: 150px;
+        font-size: 15px;
+    }
+
+    .form-group input {
+        height: 35px;
+    }
+
+    .post-title h1 {
+        font-size: 30px;
+    }
+
+    .submit-btn {
+        font-size: 15px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        height: 35px;
+    }
+}
+
+@media (max-width:650px) {
+    .post-content{
+        height: 80vh;
+        overflow-y: auto;
+        scrollbar-width: none;
+    }
+    .post-form {
+        display: grid;
+        margin: 10px;
+        padding: 10px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        /* background-color: aqua; */
+        align-items: center;
+    }
+
+    .form-group {
+        /* background-color: red; */
+        width: 200px;
+        font-size: 12px;
+        margin: auto;
+    }
+
+    .form-group input {
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .form-group select {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .post-title h1 {
+        font-size: 25px;
+    }
+
+    .submit-btn {
+        font-size: 12px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        height: 30px;
+    }
+}
+
+@media (max-width:550px){
+    .post-content{
+        height: 85vh;
+        width: 80%;
+    }
+    .post-form {
+        display: grid;
+        margin: 10px;
+        padding: 10px;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        /* background-color: aqua; */
+        align-items: center;
+    }
+
+    .form-group {
+        /* background-color: red; */
+        width: 90%;
+        font-size: 10px;
+        margin: auto;
+    }
+
+    .form-group input {
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .form-group select {
+        height: 38px;
+        font-size: 12px;
+    }
+
+    .post-title h1 {
+        font-size: 20px;
+    }
+
+    .submit-btn {
+        font-size: 12px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        height: 30px;
+        width: 90%;
+        margin: auto;
+    }
+}
+
+@media (max-height:500px){
+    .post-content{
+        height: 85vh;
+        overflow-y: auto;
+    }
+}

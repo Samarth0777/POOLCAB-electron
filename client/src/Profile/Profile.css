@@ -1,0 +1,250 @@
+.profile-wrapper {
+    background-color: rgb(35, 35, 35);
+    padding-left: 60px;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    align-items: center;
+    color: white;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.profile-content {
+    background: rgba(97, 97, 97, 0.2);
+    width: 60%;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+    /* box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.207); */
+}
+
+.profile-content h2 {
+    font-weight: 350;
+    margin: 30px;
+}
+
+.profile-grid {
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    column-gap: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.edit-button,
+.save-button {
+    display: block;
+    margin: 0 auto 10px;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 100;
+    transition: background 0.3s ease;
+}
+
+.save-button:hover {
+    background: rgb(18, 188, 18);
+}
+
+.edit-button:hover {
+    background: #ffffff;
+    color: black;
+}
+
+.profile-label {
+    /* background-color: green; */
+    display: flex;
+    justify-content: center;
+    font-weight: 350;
+
+}
+
+.value {
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: center;
+    font-weight: 350;
+}
+
+@media (max-width:900px) {
+    .profile-content h2 {
+        font-size: 20px;
+    }
+
+    .profile-label {
+        font-size: 15px;
+    }
+
+    .value {
+        font-size: 15px;
+    }
+}
+
+@media (max-width:700px) {
+    .profile-content h2 {
+        font-size: 18px;
+    }
+
+    .profile-label {
+        font-size: 13px;
+    }
+
+    .value {
+        font-size: 13px;
+    }
+
+    .edit-button,
+    .save-button {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width:600px) {
+    .profile-content h2 {
+        font-size: 18px;
+        margin: 20px;
+    }
+
+    .profile-label {
+        font-size: 13px;
+    }
+
+    .value {
+        font-size: 13px;
+    }
+
+    .edit-button,
+    .save-button {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .profile-grid {
+        /* background-color: red; */
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        column-gap: 8px;
+        padding: 10px;
+        margin: 10px;
+    }
+}
+
+@media (max-width:550px){
+    .profile-content h2 {
+        font-size: 15px;
+        margin: 20px;
+    }
+
+    .profile-label {
+        font-size: 12px;
+    }
+
+    .value {
+        font-size: 12px;
+    }
+
+    .edit-button,
+    .save-button {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .profile-grid {
+        /* background-color: red; */
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        column-gap: 8px;
+        padding: 10px;
+        margin: 10px;
+    }
+}
+
+@media (max-width:480px){
+    .profile-content{
+        /* height: 85vh; */
+        width: 80%;
+        overflow-x: auto;
+    }
+    .profile-content h2 {
+        font-size: 18px;
+        margin: 20px;
+    }
+
+    .profile-label {
+        /* background-color: yellow; */
+        margin: auto;
+        font-size: 13px;
+        max-width: 100%;
+        justify-content: flex-start;
+    }
+
+    .value {
+        margin:auto;
+        /* background-color: green; */
+        font-size: 13px;
+        justify-content: flex-start;
+        max-width: 100%;
+        margin-bottom: 15px;
+        overflow-x: auto;
+    }
+
+    .edit-button,
+    .save-button {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .profile-grid {
+        /* background-color: red; */
+        max-width: 80%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0px;
+        column-gap: 8px;
+        padding: 10px;
+        margin: 10px;
+    }
+}
+
+.logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 100;
+    transition: background 0.3s ease;
+    z-index: 3000;
+}
+
+.logout-btn:hover{
+    color: black;
+    background-color: rgb(255, 0, 0);
+}
+
+@media (max-height:500px){
+    .profile-content{
+        height: 85vh;
+        overflow-y: auto;
+    }
+}

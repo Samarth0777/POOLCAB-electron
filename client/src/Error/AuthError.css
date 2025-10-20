@@ -1,0 +1,85 @@
+.auth-error-wrapper {
+    background-color: rgb(35, 35, 35, 0.2);
+    width: 100%;
+    height: 100vh;
+    /* margin-left: 200px; */
+    display: flex;
+    justify-content: center;
+    /* padding-left: 60px; */
+    overflow-y: auto;
+    scrollbar-width: none;
+    position: fixed;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.auth-error-content {
+    /* margin: 10px; */
+    background: rgba(0, 0, 0, 0.3);
+    /* semi-transparent */
+    backdrop-filter: blur(0px);
+    /* glassy effect */
+    padding: 20px;
+    height: 30vh;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    width: 400px;
+    max-width: 600px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+    position: relative;
+    color: #ffffff;
+    animation: popupScale 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+    border: 1px solid rgb(63, 155, 38);
+    /* subtle border for contrast */
+}
+
+.auth-error-content h2 {
+    font-weight: 350;
+}
+
+.auth-login-btn {
+    display: block;
+    margin: 10px;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 100;
+    transition: background 0.3s ease;
+}
+
+.auth-login-btn:hover {
+    background: #ffffff;
+    color: black;
+}
+
+@media (max-width:480px) {
+    .auth-error-content h2 {
+        font-size: 18px;
+    }
+    .auth-error-content{
+        width: 300px;
+    }
+    .auth-login-btn{
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width:350px) {
+    .auth-error-content h2 {
+        font-size: 16px;
+    }
+    .auth-error-content{
+        width: 250px;
+    }
+    .auth-login-btn{
+        font-size: 0.8rem;
+    }
+}
