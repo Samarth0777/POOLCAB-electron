@@ -1,0 +1,53 @@
+{
+  "name": "p2_testing",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "electron/main.js",
+  "build": {
+    "appId": "com.example.myapp",
+    "productName": "POOLCAB",
+    "directories": {
+      "buildResources": "assets",
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "client/dist/**/*"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"wait-on http://localhost:5173 && electron electron/main.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "electron-builder install-app-deps",
+    "react-build": "cd client && npm install && npm run build",
+    "electron-build": "electron-builder",
+    "build": "npm run react-build && npm run electron-build",
+    "start": "concurrently \"npm:start-react\" \"npm:start-electron\"",
+    "start-react": "cd client && npm start",
+    "start-electron": "wait-on http://localhost:5173 && electron .",
+    "build:client": "npm run build --prefix client",
+    "build:electron": "electron-builder"
+    ,"install-hooks": "git config core.hooksPath .githooks || true"
+  },
+  "devDependencies": {
+    "electron": "^38.2.1",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "wait-on": "^9.0.1"
+  }
+}

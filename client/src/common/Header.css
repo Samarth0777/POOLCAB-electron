@@ -1,0 +1,76 @@
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 60px; /* collapsed width */
+    background-color: #000;
+    color: white;
+    padding-top: 20px;
+    transition: width 0.3s ease;
+    z-index: 2000;
+    overflow: hidden;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.sidebar.expanded {
+    width: 200px; /* expanded width */
+    background-color: #000000d1;
+}
+
+.sidebar-item {
+    /* background-color: red; */
+    display: flex;
+    /* justify-content: flex-start; */
+    margin: 12px 5px;
+    align-items: center;
+    padding: 5px 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sidebar-item:hover {
+    background-color: rgb(41, 205, 41);
+    /* border-radius: 10px; */
+}
+
+.icon {
+    font-size: 20px;
+    transition: margin 0.3s ease, justify-content 0.3s ease;
+    padding: 8px;
+    display: flex;
+    border-radius: 50%;
+}
+.icon.active {
+    background-color: rgb(41, 205, 41);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+}
+.icon.active {
+    background-color: rgb(41, 205, 41);
+    color: white;
+    transition: background-color 0.3s;
+}
+
+/* Icon alignment in collapsed mode */
+.icon.collapsed {
+    margin: auto;
+}
+
+/* Icon alignment in expanded mode */
+.icon.expanded {
+    margin: 0 16px;
+}
+
+.label {
+    /* background-color: yellow; */
+    white-space: nowrap;
+    font-weight: 400;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+@media (max-width:450px){
+    .sidebar.expanded {
+        width: 150px; /* expanded width */
+    }
+}
